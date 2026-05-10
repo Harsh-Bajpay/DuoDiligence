@@ -1,0 +1,6 @@
+{
+  "name": "DueDiligence.AI",
+  "description": "An autonomous multi-agent system that generates comprehensive, live due diligence reports by orchestrating web scrapers and reasoning agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
